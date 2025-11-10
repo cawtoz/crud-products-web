@@ -1,0 +1,20 @@
+.confirm-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.confirm-modal-message {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.confirm-modal-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}

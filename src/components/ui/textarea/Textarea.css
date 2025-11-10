@@ -1,0 +1,73 @@
+.textarea-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.textarea-label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+}
+
+.textarea-required {
+  color: var(--danger);
+  margin-left: 0.25rem;
+}
+
+.textarea-field {
+  padding: 0.875rem 1rem;
+  border: 2px solid var(--border-light);
+  font-size: 0.9375rem;
+  font-family: inherit;
+  transition: all 0.2s ease;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  resize: vertical;
+  min-height: 100px;
+  border-radius: var(--radius-md);
+  line-height: 1.6;
+}
+
+.textarea-field:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-light);
+}
+
+.textarea-field:disabled {
+  background: var(--bg-tertiary);
+  color: var(--text-tertiary);
+  cursor: not-allowed;
+}
+
+.textarea-field.textarea-error {
+  border-color: var(--danger);
+}
+
+.textarea-field.textarea-error:focus {
+  box-shadow: 0 0 0 3px rgba(253, 29, 71, 0.1);
+}
+
+.textarea-error-message {
+  font-size: 0.8125rem;
+  color: var(--danger);
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .textarea-field {
+    padding: 0.75rem 0.875rem;
+    font-size: 0.875rem;
+    min-height: 90px;
+  }
+
+  .textarea-label {
+    font-size: 0.8125rem;
+  }
+
+  .textarea-error-message {
+    font-size: 0.75rem;
+  }
+}

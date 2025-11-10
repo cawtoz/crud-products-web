@@ -1,0 +1,23 @@
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.form-error {
+  padding: 1rem 1.25rem;
+  background: var(--accent-light);
+  color: var(--danger);
+  font-size: 0.875rem;
+  font-weight: 500;
+  border-left: 4px solid var(--danger);
+  border-radius: var(--radius-sm);
+}
+
+.form-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  margin-top: 0.5rem;
+}
